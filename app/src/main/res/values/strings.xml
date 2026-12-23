@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">FairGo</string>
+    <string name="brand_title">FairGo</string>
+    <string name="brand_subtitle">Fair Fares • Safe Rides • All Pakistan</string>
+    <string name="hero_tagline">Your Fair Fare, Your Safe Ride</string>
+    <string name="hero_sub">Drop Only, Return to Pickup, Family Trips &amp; Monthly Pick &amp; Drop across Karachi, Lahore, Islamabad, Hyderabad, Kotri &amp; more.</string>
+    <string name="add_vehicle_button">Add Vehicle</string>
+    <string name="add_vehicle_full">Add Your Vehicle (Driver)</string>
+    <string name="nav_find_ride">Find Ride</string>
+    <string name="nav_list_vehicle">List Vehicle</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="search_placeholder">Search any city in Pakistan, van, car, rickshaw…</string>
+    <string name="filter_area_label">City / Area</string>
+    <string name="filter_vehicle_label">Vehicle Type</string>
+    <string name="filter_ac_label">Comfort</string>
+    <string name="all_label">All</string>
+    <string name="ac_label">AC</string>
+    <string name="non_ac_label">Non-AC</string>
+    <string name="verified_badge">Verified Driver</string>
+    <string name="action_book_seat">Book Seat</string>
+    <string name="action_email">Email</string>
+    <string name="action_call_now">Call Now</string>
+    <string name="empty_rides_title">No matching rides found</string>
+    <string name="empty_rides_subtitle">Try clearing filters or searching another city in Pakistan.</string>
+    <string name="clear_filters">Clear Filters</string>
+    <string name="register_title">List Your Vehicle</string>
+    <string name="register_subtitle">New listings start as Pending Review until approved using Admin Approval Mode in the Dashboard.</string>
+    <string name="dashboard_title">Driver Dashboard</string>
+    <string name="dashboard_subtitle">Manage incoming booking inquiries &amp; your listed vehicles</string>
+    <string name="booking_modal_title">Book a Seat</string>
+    <string name="send_booking_inquiry">Send Booking Inquiry</string>
+    <string name="inquiry_sent_title">Booking Inquiry Sent!</string>
+</resources>

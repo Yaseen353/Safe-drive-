@@ -1,0 +1,8 @@
+{
+  "name": "FairGo",
+  "description": "FairGo — safety-first ride-hailing with flexible fare offers, live trip sharing, verified captains, school pick & drop safety portal, encrypted audio blackbox, and local dining across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
